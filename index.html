@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Synth Studio · Custom software and AI automation, live in days</title>
+<meta name="description" content="We build custom platforms, CRMs and AI automation around how your business actually works. Real builds shown running. The audit is free.">
+<link rel="canonical" href="https://thegirlsroomdxb.github.io/synth-landing/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Custom software and AI automation, live in days.">
+<meta property="og:description" content="The Synth Studio builds the system your week actually needs. Real builds, really running. The audit is free.">
+<meta property="og:url" content="https://thegirlsroomdxb.github.io/synth-landing/">
+<meta property="og:image" content="https://thegirlsroomdxb.github.io/synth-landing/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#08060f">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" as="image" href="assets/stage_a_1600.jpg">
+<link rel="stylesheet" href="fonts-local.css">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"The Synth Studio","description":"Custom software, platforms and AI automation for founders and operators.","url":"https://www.thesynthstudio.com/","address":{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"}}
+</script>
+</head>
+<body>
+
+<div class="aurora" aria-hidden="true"></div>
+
+<header class="nav" id="top">
+  <div class="wrap nav-row">
+    <a class="nav-logo" href="#top" aria-label="The Synth Studio">
+      <img src="assets/synth-mascot-head.png" alt="" width="42" height="42">
+      <span>The Synth Studio</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-ghost" href="https://www.thesynthstudio.com/" target="_blank" rel="noopener">thesynthstudio.com</a>
+      <a class="btn nav-cta" href="#call"><span class="cta-long">Get the free audit</span><span class="cta-short">Free audit</span></a>
+    </nav>
+  </div>
+</header>
+
+<!-- Scroll-scrubbed hero: the week rebuilds itself as you scroll -->
+<section class="scrub" aria-label="A chaotic back office dissolves into one clean system as you scroll">
+  <div class="scrub-stage">
+    <video id="scrubVideo" muted playsinline preload="none" poster="assets/stage_a_1600.jpg">
+      <source src="assets/week_scrub_1440.mp4" type="video/mp4">
+    </video>
+    <div class="scrub-shade"></div>
+
+    <div class="hero-topline">
+      <div class="wrap">
+        <p class="eyebrow">For founders and operators</p>
+        <h1>Custom software and AI automation, live in <span class="accent">days</span>.</h1>
+        <p class="lead">We rebuild the week your team loses to admin.</p>
+      </div>
+    </div>
+
+    <div class="scrub-copy">
+      <div class="wrap">
+        <div class="stage-word" aria-hidden="true">
+          <span></span><span><span class="accent">days</span>, not quarters.</span><span>without the <span class="accent">overhead</span>.</span><span>built around <span class="accent">you</span>.</span>
+        </div>
+        <p class="stage-line">
+          <span></span>
+          <span>Working software live in days, wired into the tools you already run.</span>
+          <span>No discovery theatre and no hourly change requests. Fixed scope, agreed up front.</span>
+          <span>Custom-coded around how you actually operate. The audit is free.</span>
+        </p>
+      </div>
+    </div>
+
+    <div class="scrub-hint">Scroll</div>
+  </div>
+</section>
+
+<!-- Reduced-motion / load-failure fallback -->
+<template id="fallbackHero">
+  <section class="page-hero" aria-label="A calm operations room with one clean glowing system">
+    <img src="assets/stage_d_1600.jpg" alt="A clear desk beneath one large luminous wall display of soft abstract shapes in a deep violet room">
+    <div class="wrap">
+      <p class="eyebrow">For founders and operators</p>
+      <h1>Custom software and AI automation, live in <span class="accent">days</span>.</h1>
+      <p class="lead">We rebuild the week your team loses to admin. The audit is free.</p>
+    </div>
+  </section>
+</template>
+
+<section class="section" id="proof">
+  <div class="wrap">
+    <p class="eyebrow">01 · Proof</p>
+    <div class="split">
+      <h2>Real builds, really <span class="accent">running</span>.</h2>
+      <p class="lead">Not mockups and not templates. These are just a few of the systems we shipped, moving the way they move for the people who run on them every day.</p>
+    </div>
+
+    <div class="theatre reveal" id="theatre">
+      <div class="frame">
+        <div class="frame-bar">
+          <span class="frame-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="frame-url" id="frameUrl">traderdna.me</span>
+          <a class="frame-live" id="frameLive" href="https://traderdna.me" target="_blank" rel="noopener">Visit live</a>
+        </div>
+        <div class="frame-body" id="frameBody">
+          <img class="frame-poster" id="framePoster" alt="" hidden>
+          <video class="frame-vid" muted playsinline preload="none"></video>
+          <video class="frame-vid" muted playsinline preload="none"></video>
+          <div class="frame-card" id="frameCard" hidden></div>
+        </div>
+      </div>
+      <div class="theatre-rail" role="tablist" aria-label="Builds">
+        <button class="t-tab" role="tab" aria-selected="true" data-build="0">
+          <b>Trader DNA</b>
+          <span>Trading journal platform with AI analysis, for a fintech founder</span>
+          <i class="t-tick" aria-hidden="true"></i>
+        </button>
+        <button class="t-tab" role="tab" aria-selected="false" data-build="1">
+          <b>Red Rose</b>
+          <span>Website and CRM for a Dubai executive search firm</span>
+          <i class="t-tick" aria-hidden="true"></i>
+        </button>
+        <button class="t-tab" role="tab" aria-selected="false" data-build="2">
+          <b>The Girls Room</b>
+          <span>Website, membership platform and CRM for a Dubai women's network</span>
+          <i class="t-tick" aria-hidden="true"></i>
+        </button>
+      </div>
+      <p class="theatre-note">Private systems appear with sample data. Client work stays under NDA until a client says otherwise.</p>
+      <!-- SWAP: once permission pings come back, note becomes "Names shown with our clients' permission." -->
+    </div>
+
+    <p class="proof-more reveal">Prefer to click around a sample system yourself? The live demo is on <a href="https://www.thesynthstudio.com/" target="_blank" rel="noopener">thesynthstudio.com</a>.</p>
+  </div>
+</section>
+
+<section class="section" id="speed">
+  <div class="wrap">
+    <p class="eyebrow">02 · Speed</p>
+    <div class="split">
+      <h2><span class="accent">Days</span>, not quarters.</h2>
+      <p class="lead">An AI admin automation for a UK recruitment boutique went live in about one working week. That pace is the point.</p>
+    </div>
+    <div class="tl reveal" id="timeline">
+      <div class="tl-rail" aria-hidden="true"><i id="tlFill"></i></div>
+      <ol class="tl-stops">
+        <li>
+          <b>Day 1</b>
+          <h3>The audit</h3>
+          <p>One manual process, mapped and priced. Free.</p>
+        </li>
+        <li>
+          <b>Day 2</b>
+          <h3>Scope agreed</h3>
+          <p>Fixed price and fixed scope, in writing.</p>
+        </li>
+        <li>
+          <b>Days 3 to 6</b>
+          <h3>The build</h3>
+          <p>Working software, demoed on the real thing.</p>
+        </li>
+        <li>
+          <b>Day 7</b>
+          <h3>Live</h3>
+          <p>Wired into your stack and running.</p>
+        </li>
+      </ol>
+    </div>
+    <p class="tl-note reveal">How the recruitment build ran. Bigger builds take longer, and we say so before we start.</p>
+  </div>
+</section>
+
+<section class="section" id="difference">
+  <div class="wrap">
+    <p class="eyebrow">03 · The difference</p>
+    <div class="split">
+      <h2>The build without the <span class="accent">overhead</span>.</h2>
+      <p class="lead">A traditional dev house sells you its process. You are buying a working system.</p>
+    </div>
+    <div class="compare reveal" role="table" aria-label="A traditional dev house compared with The Synth Studio">
+      <div class="compare-row compare-head" role="row">
+        <div role="columnheader">A traditional dev house</div>
+        <div role="columnheader">The Synth Studio</div>
+      </div>
+      <div class="compare-row" role="row">
+        <div role="cell"><s>Discovery phase, weeks of workshops</s></div>
+        <div role="cell">Free audit, days</div>
+      </div>
+      <div class="compare-row" role="row">
+        <div role="cell"><s>Learns your business on your budget</s></div>
+        <div role="cell">Arrives fluent in the tools you already run</div>
+      </div>
+      <div class="compare-row" role="row">
+        <div role="cell"><s>Change requests by the hour</s></div>
+        <div role="cell">Fixed scope, agreed up front</div>
+      </div>
+      <div class="compare-row" role="row">
+        <div role="cell"><s>Layers of account management</s></div>
+        <div role="cell">The people building it, in the chat</div>
+      </div>
+    </div>
+    <p class="compare-close reveal">The audit is free, the scope is fixed, and the people in the chat are the people building it.</p>
+  </div>
+</section>
+
+<section class="section" id="code">
+  <div class="wrap">
+    <p class="eyebrow">04 · Custom-coded</p>
+    <div class="split">
+      <h2>Coded around your business, not <span class="accent">assembled</span> from a theme.</h2>
+      <p class="lead">Templates decide how your business should work. We write the system around how it already does, then make it better.</p>
+    </div>
+    <div class="morph reveal" id="morph">
+      <div class="morph-code" aria-hidden="true">
+        <div class="morph-code-bar"><span></span><span></span><span></span></div>
+        <pre id="morphPre"></pre>
+      </div>
+      <div class="morph-ui" aria-label="The same logic, running as your system">
+        <div class="mu-row"><i></i><div><b>New enquiry</b><span>Landed 09:41, read in full</span></div></div>
+        <div class="mu-row"><i></i><div><b>Reply drafted</b><span>In your tone, waiting for send</span></div></div>
+        <div class="mu-row"><i></i><div><b>Assigned</b><span>Routed to the right person</span></div></div>
+        <div class="mu-row"><i></i><div><b>Slot held</b><span>Tuesday 10:30, in the diary</span></div></div>
+        <div class="mu-row"><i></i><div><b>You know</b><span>One summary, not six pings</span></div></div>
+      </div>
+    </div>
+    <ul class="morph-points reveal">
+      <li>No page builders and no plugin stacks.</li>
+      <li>Features shaped to your workflow, not the nearest add-on.</li>
+      <li>Built to change when your business does.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="wrap">
+    <p class="eyebrow">05 · What we build</p>
+    <div class="split">
+      <h2>Four ways <span class="accent">in</span>.</h2>
+      <p class="lead">Four clusters, one team. Start with the one that hurts.</p>
+    </div>
+    <div class="clusters reveal">
+      <div class="cluster">
+        <h3>The platform</h3>
+        <p>One system instead of a stack of tools.</p>
+        <ul>
+          <li>Custom platforms</li>
+          <li>Websites built to convert</li>
+          <li>Client portals</li>
+          <li>Dashboards and reporting</li>
+        </ul>
+      </div>
+      <div class="cluster">
+        <h3>The automations</h3>
+        <p>The admin runs itself by morning.</p>
+        <ul>
+          <li>Workflow automation</li>
+          <li>Invoicing and reconciliation</li>
+          <li>Document generation</li>
+          <li>Data moving itself between your tools</li>
+        </ul>
+      </div>
+      <div class="cluster">
+        <h3>The agents</h3>
+        <p>AI where it actually earns its keep.</p>
+        <ul>
+          <li>Enquiry handling and follow-up</li>
+          <li>Lead qualification</li>
+          <li>Drafting in your tone</li>
+          <li>WhatsApp and Telegram bots</li>
+        </ul>
+      </div>
+      <div class="cluster">
+        <h3>The odd jobs</h3>
+        <p>The fixes your ops team never gets to.</p>
+        <ul>
+          <li>CRM and ERP setup</li>
+          <li>Spreadsheet rescue</li>
+          <li>Integrations and APIs</li>
+          <li>Manual-work audits</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="wrap">
+    <p class="eyebrow">06 · How it works</p>
+    <div class="split">
+      <h2>No discovery <span class="accent">theatre</span>.</h2>
+      <p class="lead">The audit is the discovery, and it is free.</p>
+    </div>
+    <div class="steps reveal">
+      <div class="step">
+        <b>1</b>
+        <h3>Free audit</h3>
+        <p>Send one manual process. We map it, price the fix, and say what should stay manual.</p>
+      </div>
+      <div class="step">
+        <b>2</b>
+        <h3>Scoped build</h3>
+        <p>Fixed scope, working software in days, wired into your stack and demoed on the real thing.</p>
+      </div>
+      <div class="step">
+        <b>3</b>
+        <h3>Retainer</h3>
+        <p>Systems need owners. We stay on the tools, keep it running and keep shipping.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="line">
+  <div class="wrap">
+    <p class="eyebrow">07 · The line</p>
+    <div class="split">
+      <h2>Where we draw the <span class="accent">line</span>.</h2>
+      <p class="lead">Knowing where the line sits is the skill. Here is ours.</p>
+    </div>
+    <ul class="refusals reveal">
+      <li>No AI making calls that need judgment. Those stay with your people, and we build the handover in.</li>
+      <li>No automation for its own sake. If the manual way is genuinely better, the audit says so.</li>
+      <li>No hype. If AI cannot do something reliably yet, we tell you, and we put it in writing.</li>
+    </ul>
+    <p class="line-close reveal">Saying what AI cannot do is how we prove we know what it can.</p>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <p class="eyebrow">08 · Questions</p>
+    <div class="split">
+      <h2>Straight <span class="accent">answers</span>.</h2>
+      <p class="lead">The things people ask before they send the first process over.</p>
+    </div>
+    <div class="faqs reveal">
+      <details>
+        <summary>What does it cost?</summary>
+        <p>It depends on what the audit finds, and we will not pretend otherwise. The quote is fixed before we start, nothing bills by the hour, and the audit itself is free.</p>
+        <!-- SWAP: after Charlotte signs off the anchor, append "Starter builds begin from AED 30,000." -->
+      </details>
+      <details>
+        <summary>How fast is live?</summary>
+        <p>Scoped builds ship in days to weeks depending on size. A recent admin automation for a UK recruitment boutique was live in about one working week.</p>
+      </details>
+      <details>
+        <summary>Who actually builds it?</summary>
+        <p>We do. The Synth Studio is a Dubai team working UK and UAE hours, and the people in the chat are the people writing the code.</p>
+      </details>
+      <details>
+        <summary>Do we have to replace our current tools?</summary>
+        <p>Almost never. Most builds wire into what you already run and make those tools talk to each other.</p>
+      </details>
+      <details>
+        <summary>Why are the case studies anonymous?</summary>
+        <p>Client work is under NDA. We show real systems with permission and keep names out of everything else.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-band" id="call">
+  <div class="wrap">
+    <div class="cta-panel reveal">
+      <h2>The audit is <span class="accent">free</span>.</h2>
+      <p class="lead">Send us one manual process. We will map it, price the fix, and say what should stay manual.</p>
+      <a class="btn" href="https://t.me/TheSynthStudio">Message us on Telegram</a>
+      <!-- SWAP: primary CTA becomes the Cal.com booking link once it is live in the playbook -->
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer-row">
+    <a class="nav-logo" href="https://www.thesynthstudio.com/" target="_blank" rel="noopener">
+      <img src="assets/synth-mascot-head.png" alt="" width="40" height="40">
+      <span>The Synth Studio</span>
+    </a>
+    <p>© <span id="yr">2026</span> The Synth Studio · Dubai, UAE · <a href="https://www.thesynthstudio.com/" target="_blank" rel="noopener">thesynthstudio.com</a></p>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>

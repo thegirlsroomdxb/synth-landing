@@ -1,0 +1,4 @@
+capture/node_modules/
+capture/raw/
+capture/package-lock.json
+.DS_Store
